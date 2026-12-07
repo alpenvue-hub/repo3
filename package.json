@@ -4,7 +4,7 @@
 	"version": "0.0.1",
 	"scripts": {
 		"dev": "astro dev",
-		"build": "astro build",
+		"build": "astro build && printf '_worker.js\\n_routes.json\\n' > dist/.assetsignore",
 		"preview": "astro preview",
 		"astro": "astro",
 		"prettier": "prettier . --write",
@@ -39,7 +39,4 @@
 		"tsx": "^4.19.3",
 		"vitest": "^3.1.1"
 	}
-}
-"scripts": {
-  "build": "astro build && printf '_worker.js\\n_routes.json\\n' > dist/.assetsignore"
 }
